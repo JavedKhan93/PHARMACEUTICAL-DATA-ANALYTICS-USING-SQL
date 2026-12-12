@@ -1,0 +1,14 @@
+column_name,inferred_dtype,total_rows,non_empty_rows,null_count,blank_string_count,missing_pct,unique_trimmed_values
+product_name,object,195605,195605,0,0,0.0,7469
+salt_composition,object,195605,195605,0,0,0.0,2663
+manufacturer,object,195605,195605,0,0,0.0,986
+price_raw,object,195605,176169,19436,0,9.9364,3782
+price_num,float64,195605,176169,19436,0,9.9364,3782
+price_tag,object,195605,195605,0,0,0.0,2
+category,object,195605,195605,0,0,0.0,252
+description,object,195605,195605,0,0,0.0,7469
+side_effects,object,195605,195605,0,0,0.0,1184
+drug_interactions,object,195605,195605,0,0,0.0,179
+_clean_salt,object,195605,195605,0,0,0.0,879
+_clean_product,object,195605,195605,0,0,0.0,6193
+has_reviews,bool,195605,195605,0,0,0.0,2
